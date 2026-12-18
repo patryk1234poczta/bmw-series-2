@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMW serii 2, moje wymarzone auto</title>
+</head>
+<body>
+  <a href="#main">Przejdź do głównej treści</a>
+
+  <header>
+    <h1>BMW serii 2, moje wymarzone auto</h1>
+    <p>Strona o kompaktowym, sportowym samochodzie do jazdy po mieście i w trasę.</p>
+  </header>
+
+  <main id="main">
+    <section>
+      <h2>O samochodzie</h2>
+      <p>To zwinne auto segmentu C łączące sportowy charakter z wygodą na co dzień. Świetnie sprawdza się zarówno w miejskim ruchu, jak i podczas dłuższych wyjazdów za miasto.</p>
+    </section>
+
+    <section>
+      <h2>Najważniejsze elementy</h2>
+      <ul>
+        <li>Silnik: benzynowy 2.0 TwinPower Turbo</li>
+        <li>Napęd: na tylną oś (lub xDrive na cztery koła)</li>
+        <li>Skrzynia biegów: 8-biegowa automatyczna Steptronic</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Galeria</h2>
+      <figure>
+        <img src="images/bmw-seria2-bok.jpg" alt="BMW serii 2 Coupé zaparkowane przy nowoczesnym budynku, widok z boku" width="400">
+        <figcaption>Sylwetka BMW serii 2 z profilu</figcaption>
+      </figure>
+      <figure>
+        <img src="images/bmw-seria2-trasa.jpg" alt="BMW serii 2 jadące krętą asfaltową drogą o zachodzie słońca" width="400">
+        <figcaption>Wieczorna przejażdżka za miastem</figcaption>
+      </figure>
+      <figure>
+        <img src="images/bmw-seria2-wnetrze.jpg" alt="Zbliżenie na kierownicę M i nowoczesny kokpit BMW serii 2" width="400">
+        <figcaption>Kierownica i wnętrze kierowcy</figcaption>
+      </figure>
+    </section>
+
+    <section>
+      <h2>Dlaczego je lubię</h2>
+      <p>Jest dynamiczne, świetnie się prowadzi i ma ponadczasowy, sportowy wygląd.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Twoje Imię</p>
+    <p><a href="https://pl.wikipedia.org/wiki/BMW_serii_2">Artykuł o BMW serii 2 w Wikipedii</a></p>
+  </footer>
+</body>
+</html>
